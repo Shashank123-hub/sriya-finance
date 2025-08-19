@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sriya.AI — Late Payments, Solved at 99.8% Accuracy</title>
+  <meta name="description" content="Reduce late payments and defaults on P2P lending with Sriya’s LNMs and the SXI super‑feature. 99.8% accuracy, 0.998 AUC, and phased late‑payment reduction." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+    :root { --bg-dark:#0f172a; --bg-darker:#0b1220; }
+    .accent { background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 60%, #1e3a8a 100%); }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(2,6,23,.12); }
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .lift { transition: transform .25s ease, box-shadow .25s ease; }
+    .lift:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(2,6,23,.12); }
+    .stat { font-variant-numeric: tabular-nums; }
+    .marquee { overflow:hidden; position:relative; }
+    .marquee-track { display:flex; gap:2rem; position:absolute; white-space:nowrap; animation:scroll 18s linear infinite; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%);} }
+    .split { display:grid; grid-template-columns: 1fr; }
+    @media (min-width: 1024px){ .split { grid-template-columns: 1.1fr 1fr; min-height: 70vh; } }
+    .card { border: 1px solid rgba(2,6,23,.08); }
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+  <!-- Minimal header -->
+  <header class="bg-white/70 backdrop-blur supports-[backdrop-filter]:bg-white/70 sticky top-0 z-30 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="h-8 w-8 rounded-lg bg-slate-900 text-white flex items-center justify-center">S</div>
+        <span class="font-semibold tracking-wide">SRIYA.AI</span>
+      </div>
+      <nav class="hidden sm:flex gap-5 text-sm">
+        <a href="#problem" class="hover:underline">Problem</a>
+        <a href="#solution" class="hover:underline">Solution</a>
+        <a href="#how" class="hover:underline">How</a>
+        <a href="#proof" class="hover:underline">Proof</a>
+        <a href="#cta" class="hover:underline">Start</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO split-screen -->
+  <section class="split">
+    <div class="accent text-white p-10 flex items-center">
+      <div class="max-w-xl">
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Late Payments, Solved at 99.8% Accuracy</h1>
+        <p class="mt-3 text-lg/8 text-white/90">SXI compresses dozens of credit signals into a single score — a <em>2‑dimensional decision</em> against your business threshold — so you intervene with precision.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#cta" class="inline-flex items-center rounded-xl bg-white px-5 py-3 text-slate-900 font-semibold shadow-soft hover:opacity-90">Start a Pilot</a>
+          <a href="#proof" class="inline-flex items-center rounded-xl px-5 py-3 ring-1 ring-white/30 text-white font-semibold hover:bg-white/10">See the Proof</a>
+        </div>
+        <p class="mt-3 text-[12px] text-white/70">CPU‑friendly, explainable, and audit‑ready.</p>
+      </div>
+    </div>
+    <div class="p-10 flex items-center">
+      <div class="grid grid-cols-2 gap-4 w-full">
+        <div class="rounded-2xl bg-slate-50 p-5 ring-1 ring-slate-200 shadow-soft text-center">
+          <div class="text-xs text-slate-600">Accuracy</div>
+          <div class="text-3xl font-extrabold stat" data-count="99.8">0</div>
+          <div class="text-[11px] text-slate-500">test & validation</div>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-5 ring-1 ring-slate-200 shadow-soft text-center">
+          <div class="text-xs text-slate-600">AUC</div>
+          <div class="text-3xl font-extrabold">0.998</div>
+          <div class="text-[11px] text-slate-500">near‑perfect</div>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-5 ring-1 ring-slate-200 shadow-soft text-center">
+          <div class="text-xs text-slate-600">Misclassifications</div>
+          <div class="text-3xl font-extrabold">≈0.5%</div>
+          <div class="text-[11px] text-slate-500">per class</div>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-5 ring-1 ring-slate-200 shadow-soft text-center">
+          <div class="text-xs text-slate-600">Correlation</div>
+          <div class="text-3xl font-extrabold">0.99</div>
+          <div class="text-[11px] text-slate-500">SXI ↔ late payments</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee band -->
+  <section class="marquee bg-slate-900 text-white">
+    <div class="marquee-track py-3 px-6 text-sm opacity-90">
+      <span>99.8% Accuracy</span>
+      <span>•</span>
+      <span>0.998 AUC</span>
+      <span>•</span>
+      <span>20% → 50% → 80% late‑payment reduction over phases</span>
+      <span>•</span>
+      <span>CPU‑friendly · Explainable · Audit‑ready</span>
+      <span>•</span>
+      <span>99.8% Accuracy</span>
+      <span>•</span>
+      <span>0.998 AUC</span>
+      <span>•</span>
+      <span>20% → 50% → 80% late‑payment reduction over phases</span>
+      <span>•</span>
+      <span>CPU‑friendly · Explainable · Audit‑ready</span>
+    </div>
+  </section>
+
+  <!-- PROBLEM split -->
+  <section id="problem" class="split">
+    <div class="p-10 flex items-center">
+      <div class="max-w-xl">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">The Problem</h2>
+        <p class="mt-2 text-slate-700">Late payments and defaults crush margins. Legacy models miss edge cases, drift with cycles, and lack explainability — leading to blanket declines and poor customer experience.</p>
+        <div class="mt-4 grid sm:grid-cols-2 gap-3">
+          <div class="rounded-2xl p-5 card bg-white shadow-soft">
+            <div class="text-sm font-semibold text-slate-700">What’s at stake</div>
+            <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+              <li>Net return volatility</li>
+              <li>False declines & lost growth</li>
+              <li>Higher collections costs</li>
+            </ul>
+          </div>
+          <div class="rounded-2xl p-5 card bg-white shadow-soft">
+            <div class="text-sm font-semibold text-slate-700">Where tools break</div>
+            <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+              <li>Black‑box scores, no levers</li>
+              <li>Static rules on dynamic borrowers</li>
+              <li>GPU costs at scale</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-slate-50 p-10 flex items-center">
+      <div class="max-w-md">
+        <div class="rounded-2xl p-5 ring-1 ring-slate-200 bg-white shadow-soft">
+          <div class="text-sm font-semibold text-slate-700">What good looks like</div>
+          <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+            <li>Near‑perfect AUC (≥0.998)</li>
+            <li>≤ ~0.5% misclassifications per class</li>
+            <li>Phased late‑payment reduction (20 → 50 → 80%)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION split -->
+  <section id="solution" class="split">
+    <div class="accent text-white p-10 flex items-center">
+      <div class="max-w-xl">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">The Sriya Solution</h2>
+        <p class="mt-2 text-white/90">Sriya’s <span class="font-semibold">Large Numerical Models (LNMs)</span> and the <span class="font-semibold">SXI</span> super‑feature reduce complexity to one score that tracks late‑payment outcomes with a 0.99 correlation. Lower SXI → lower late payments.</p>
+        <div class="mt-5 grid sm:grid-cols-3 gap-3">
+          <div class="rounded-2xl p-5 bg-white/10 ring-1 ring-white/20">
+            <div class="text-sm font-semibold">Simplify</div>
+            <p class="mt-1 text-sm text-white/85">5–10 models → one score with near‑perfect delineation.</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/10 ring-1 ring-white/20">
+            <div class="text-sm font-semibold">Explain</div>
+            <p class="mt-1 text-sm text-white/85">Decision trees expose feature paths and business levers.</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/10 ring-1 ring-white/20">
+            <div class="text-sm font-semibold">Execute</div>
+            <p class="mt-1 text-sm text-white/85">Band to actions: approvals, pricing, limits, collections.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="p-10 flex items-center">
+      <div class="grid grid-cols-3 gap-3 w-full">
+        <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200 text-center">
+          <div class="text-xs text-slate-600">Accuracy</div>
+          <div class="text-2xl font-extrabold stat" data-count="99.8">0</div>
+          <div class="text-[11px] text-slate-600">%</div>
+        </div>
+        <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200 text-center">
+          <div class="text-xs text-slate-600">AUC</div>
+          <div class="text-2xl font-extrabold">0.998</div>
+          <div class="text-[11px] text-slate-600">ROC</div>
+        </div>
+        <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200 text-center">
+          <div class="text-xs text-slate-600">Correlation</div>
+          <div class="text-2xl font-extrabold">0.99</div>
+          <div class="text-[11px] text-slate-600">SXI ↔ late payments</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW (three-up tiles) -->
+  <section id="how" class="max-w-7xl mx-auto px-6 py-14">
+    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">How it works</h2>
+    <div class="mt-6 grid md:grid-cols-3 gap-4">
+      <div class="rounded-2xl p-5 card bg-white shadow-soft reveal">
+        <div class="text-sm font-semibold text-slate-700">Unify credit signals</div>
+        <p class="mt-1 text-sm text-slate-600">Join <code>history</code>, <code>income</code>, <code>DTI</code>, <code>utilization</code>, <code>repayment</code>.</p>
+      </div>
+      <div class="rounded-2xl p-5 card bg-white shadow-soft reveal">
+        <div class="text-sm font-semibold text-slate-700">Compute SXI</div>
+        <p class="mt-1 text-sm text-slate-600">Ensemble → one score per borrower; risk‑banded with confidence.</p>
+      </div>
+      <div class="rounded-2xl p-5 card bg-white shadow-soft reveal">
+        <div class="text-sm font-semibold text-slate-700">Band to actions</div>
+        <p class="mt-1 text-sm text-slate-600">Approvals, pricing, credit limits, collections, and coaching.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF (cards) -->
+  <section id="proof" class="max-w-7xl mx-auto px-6 pb-16">
+    <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Proof</h2>
+    <div class="mt-6 grid md:grid-cols-2 gap-4">
+      <div class="rounded-2xl p-6 ring-1 ring-slate-200 bg-white shadow-soft reveal">
+        <h3 class="text-sm font-semibold text-slate-700">Model performance</h3>
+        <ul class="mt-2 text-sm text-slate-700 space-y-2 list-disc pl-4">
+          <li>Accuracy: <strong>99.80%</strong> (test & validation)</li>
+          <li>AUC: <strong>0.998</strong></li>
+          <li>Confusion matrices: ~0.5% per‑class error</li>
+        </ul>
+        <p class="mt-2 text-[11px] text-slate-500">Outperforms RF (78.8%), XGB (84.5%), MOE (92.1%), SVM (AUC 0.935).</p>
+      </div>
+      <div class="rounded-2xl p-6 ring-1 ring-slate-200 bg-white shadow-soft reveal">
+        <h3 class="text-sm font-semibold text-slate-700">Business impact</h3>
+        <ul class="mt-2 text-sm text-slate-700 space-y-2 list-disc pl-4">
+          <li>Phased late‑payment reduction: <strong>20%</strong> (initial)</li>
+          <li>Mid‑term: <strong>50%</strong> reduction</li>
+          <li>Long‑term: <strong>80%</strong> reduction</li>
+        </ul>
+        <p class="mt-2 text-[11px] text-slate-500">Thresholds tuneable by risk, ROI, and portfolio constraints.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="accent text-white">
+    <div class="max-w-7xl mx-auto px-6 py-14">
+      <div class="grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-8 reveal">
+          <h2 class="text-3xl font-extrabold">Ready to cut late payments — precisely?</h2>
+          <p class="mt-2 text-white/85">Run a blind pilot on last quarter’s cohort. We’ll compute SXI, band to actions, and show uplift.</p>
+        </div>
+        <div class="md:col-span-4 reveal">
+          <div class="flex flex-wrap gap-3">
+            <a href="mailto:sk@sriyaai.com?subject=Sriya%20Finance%20Pilot" class="inline-flex items-center rounded-xl bg-white px-5 py-3 text-slate-900 font-semibold shadow-soft hover:opacity-90">Start a Pilot</a>
+            <a href="https://sriya.ai" target="_blank" rel="noopener" class="inline-flex items-center rounded-xl px-5 py-3 ring-1 ring-white/30 text-white font-semibold hover:bg-white/10">Learn More</a>
+          </div>
+          <p class="mt-2 text-[11px] text-white/70">Privacy‑first. CPU‑efficient. Explainable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-950 text-white">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-sm text-white/70">© 2025 Sriya.AI — Finance (Late Payments) Microsite</div>
+      <div class="text-sm text-white/70">LNMs · SXI · Risk</div>
+    </div>
+  </footer>
+
+  <script>
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Count-up stats
+    function animateCount(el) {
+      const raw = el.dataset.count || "0";
+      const target = parseFloat(raw);
+      const suffix = isNaN(target) ? "" : "%";
+      let start = 0;
+      const dur = 1200;
+      const t0 = performance.now();
+      function frame(t){
+        const p = Math.min(1, (t - t0) / dur);
+        const val = (start + (target - start) * p).toFixed(1);
+        el.textContent = isNaN(target) ? raw : (val + suffix);
+        if (p < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    const statObserver = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if (e.isIntersecting){
+          animateCount(e.target);
+          statObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('.stat').forEach(el => statObserver.observe(el));
+  </script>
+</body>
+</html>
